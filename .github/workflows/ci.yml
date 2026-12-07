@@ -1,6 +1,6 @@
 name: CI
 
-# Offline check on every push and pull request: the examples compile on the oldest and newest supported Python.
+# Offline check on every push and pull request: the examples compile on the oldest and newest supported Python (3.10 and 3.13).
 # Live smoke test (weekly and on demand): runs both examples against the public API. It never pays: the x402
 # example stops at the 402 answer.
 on:
@@ -19,8 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     strategy:
+      fail-fast: false
       matrix:
-        python: ['3.9', '3.13']
+        python: ['3.10', '3.13']
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

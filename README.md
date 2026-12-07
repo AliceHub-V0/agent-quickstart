@@ -7,7 +7,7 @@ Small, dependency-free examples for developers of software agents that use the p
 - Human-readable guide: https://alicehub.app/agents/quickstart
 
 ## Requirements
-Python 3.9 or later. Standard library only.
+Python 3.10 or later. Standard library only.
 
 ## 1. MCP
 ```
