@@ -35,6 +35,12 @@ Amounts are USDC atomic units (6 decimals). **Never hard-code a price**: read it
 
 These examples never sign or send a payment. To pay, use a maintained x402 client with your own wallet, and start with the cheapest route.
 
+## Sign in as a person: CDT-Ledger
+Agents use the API above without an account. People sign in to AliceHub with CDT-Ledger, our open-source, non-custodial
+browser wallet and Sign-In with Ethereum (EIP-4361) provider for Firefox and Chrome: keys are generated and encrypted
+on the device, and every connection and signature is approved in an explicit window.
+Source, builds and releases: https://github.com/AliceHub-V0/cdt-ledger
+
 ## Other public documents
 - OpenAPI: https://api.alicehub.app/openapi.json
 - Agent card: https://api.alicehub.app/.well-known/agent-card.json
